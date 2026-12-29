@@ -32,9 +32,9 @@
 ### 结构性转型
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Rocinante1110/Rocinante1110/main/assets/structural-unemployment.mp4"><img src="./assets/dayo.jpg" width="208" alt="黄子华 ·《冇炭用》· 结构性失业" /></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/Rocinante1110/Rocinante1110@main/assets/dayo-preview.mp4"><img src="./assets/dayo.jpg" width="208" alt="黄子华 ·《冇炭用》· 结构性失业" /></a><br>
   <strong>黄子华 ·《冇炭用》· 结构性失业</strong><br>
-  <a href="https://raw.githubusercontent.com/Rocinante1110/Rocinante1110/main/assets/structural-unemployment.mp4">▶ 播放视频 · 04:44</a>　·　<a href="./assets/structural-unemployment.mp4">MP4</a>
+  <a href="https://cdn.jsdelivr.net/gh/Rocinante1110/Rocinante1110@main/assets/dayo-preview.mp4">▶ 播放视频 · 04:44</a>　·　<a href="./assets/structural-unemployment.mp4">MP4</a>
 </p>
 
 <p align="center"><em>AI 时代，我们都要做出结构性转型。</em></p>
